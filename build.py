@@ -3,7 +3,7 @@ import re
 from html import escape
 from pathlib import Path
 
-SITE_URL = "https://apophis-nyx.github.io/uniglobe-papers"
+SITE_URL = "https://apophis-nyx.github.io/uniglobe_papers"
 
 # Each subject: (slug, full name, short name, emoji)
 # The slug must match the slug used in the PDF file names.
