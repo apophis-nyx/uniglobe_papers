@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apophis-nyx.github.io/uniglobe-papers/sitemap.xml
